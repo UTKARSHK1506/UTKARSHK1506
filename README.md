@@ -2,7 +2,7 @@
 
 **Computer Science Undergraduate | Software Development | AI/ML**
 
-[LinkedIn](https://linkedin.com/in/utkarsh-k-15161532a) · [GitHub](https://github.com/UTKARSHK1506) · [Email](mailto:utkarshk1506@gmail.com) · [Portfolio](#)
+[LinkedIn](https://linkedin.com/in/utkarsh-k-15161532a) · [GitHub](https://github.com/UTKARSHK1506) · [Email](mailto:utkarshk1506@gmail.com)
 
 ---
 
