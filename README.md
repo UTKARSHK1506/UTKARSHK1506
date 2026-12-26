@@ -38,11 +38,11 @@ A federated learning system for cardiovascular risk prediction, using multiple s
 
 **Tech:** Python, PyTorch, Flower, FastAPI, ONNX, Android Kotlin
 
-### LaLiga Winner Prediction
+### JARVIS
 
-A football match prediction project using historical match data and XGBoost, with Monte Carlo simulation for season outcome analysis.
+A desktop voice assistant built with Python, combining speech recognition, LLM-powered conversations, image generation, text-to-speech, web search, and task automation.
 
-**Tech:** Python, Pandas, Scikit-learn, XGBoost
+**Tech:** Python, PyQt5, Groq, Cohere, Hugging Face, Selenium
 
 ---
 
