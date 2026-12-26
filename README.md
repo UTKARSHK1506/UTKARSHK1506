@@ -26,7 +26,7 @@ I build software applications and machine learning projects across full-stack de
 
 ## Featured Projects
 
-### [AssistIQ](https://github.com/UTKARSHK1506/AssistIQ-AI-Study-Assistant)
+### AssistIQ
 
 A local-first academic learning workspace that converts study documents into summaries, explanations, flashcards, quizzes, and document-aware chat.
 
